@@ -1,0 +1,20 @@
+{
+  "in_channels": 3,
+  "n_classes": 2,
+  "class_names": [
+    "airplane",
+    "automobile"
+  ],
+  "mean": [
+    0.4914,
+    0.4822,
+    0.4465
+  ],
+  "std": [
+    0.247,
+    0.2435,
+    0.2616
+  ],
+  "input_size": 32,
+  "variant": "v4"
+}
